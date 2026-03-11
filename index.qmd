@@ -1,0 +1,28 @@
+---
+pagetitle: "JuliaGeophysics — Julia Packages for Geophysical Research"
+toc: false
+page-layout: article
+---
+
+::: {.page-header}
+# JuliaGeophysics
+
+[A collection of Julia packages for geophysical research, modeling, and applications.]{.tagline}
+:::
+
+::: {.content-body}
+
+[Explore our packages for magnetotellurics, gravity, and more.]{.home-lede}
+
+JuliaGeophysics is an organization dedicated to developing high-performance, open-source Julia packages for geophysical applications. Our packages span electromagnetic methods (magnetotellurics, controlled-source EM), gravity, seismology, and more.
+
+We aim to provide:
+
+- **Efficient algorithms** for geophysical forward modeling and inversion
+- **Reproducible research** through open-source, well-documented code
+- **Modern Julia** for numerical computing and scientific computing
+- **Community-driven** development and contributions
+
+Browse our packages and research on this site, or visit our [GitHub organization](https://github.com/JuliaGeophysics).
+
+:::

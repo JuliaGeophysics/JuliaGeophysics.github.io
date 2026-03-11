@@ -1,0 +1,35 @@
+---
+pagetitle: "Gravity"
+toc: true
+---
+
+# Gravity
+
+## Overview
+
+Gravity methods are essential for understanding subsurface density variations. Our Julia packages provide tools for gravity data processing, forward modeling, and inversion.
+
+## Key Packages
+
+### GravityGeophysics.jl
+
+Julia codes for gravity geophysics research and applications, including:
+
+- Gravity forward modeling
+- Inversion techniques
+- Data processing workflows
+
+### INRGravity3DInv
+
+Neural network approaches for gravity inversion.
+
+## Applications
+
+- Crustal structure imaging
+- Resource exploration
+- Geothermal prospecting
+- 3D model construction
+
+## Latest Work
+
+Coming soon—publications and case studies in gravity geophysics.

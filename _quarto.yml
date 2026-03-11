@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - magnetotellurics/*.qmd
+    - gravity/*.qmd
+    - publications/*.qmd
+    - gallery/*.qmd
+
+website:
+  title: "JuliaGeophysics"
+  description: "Julia packages for geophysical research and applications"
+  favicon: images/julia-logo.svg
+  announcement:
+    icon: info-circle
+    dismissable: false
+    type: warning
+    content: "Everything on this website is under construction at the moment, and some sections may still contain filler text."
+
+  navbar:
+    background: light
+    foreground: "#2d2d2d"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Magnetotellurics"
+        href: magnetotellurics/index.qmd
+      - text: "Gravity"
+        href: gravity/index.qmd
+      - text: "Publications"
+        href: publications/index.qmd
+      - text: "Gallery"
+        href: gallery/index.qmd
+    right:
+      - icon: github
+        href: https://github.com/JuliaGeophysics
+        aria-label: GitHub
+
+  back-to-top-navigation: true
+
+format:
+  html:
+    theme:
+      light:
+        - flatly
+        - styles.scss
+    fontsize: 13pt
+    linestretch: 1.1
+    toc: true
+    toc-location: right
+    smooth-scroll: true

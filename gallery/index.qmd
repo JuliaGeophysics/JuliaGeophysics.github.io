@@ -1,0 +1,24 @@
+---
+pagetitle: "Gallery"
+toc: true
+---
+
+# Gallery
+
+## Visualizations & Case Studies
+
+Coming soon—visualizations from magnetotelluric surveys, gravity models, and 3D geophysical inversions.
+
+## Featured Projects
+
+### 3D Visualization
+
+Explore large-scale 3D models and survey results.
+
+### Interactive Plots
+
+Explore data interactively through Jupyter notebooks and web-based tools.
+
+## Contributing
+
+Have visualizations to share? [Submit them to our gallery](https://github.com/JuliaGeophysics).

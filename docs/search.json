@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "gallery/index.html",
+    "href": "gallery/index.html",
+    "title": "Gallery",
+    "section": "",
+    "text": "Coming soon—visualizations from magnetotelluric surveys, gravity models, and 3D geophysical inversions.\n\n\n\n\n\nExplore large-scale 3D models and survey results.\n\n\n\nExplore data interactively through Jupyter notebooks and web-based tools.\n\n\n\n\nHave visualizations to share? Submit them to our gallery."
+  },
+  {
+    "objectID": "gallery/index.html#visualizations-case-studies",
+    "href": "gallery/index.html#visualizations-case-studies",
+    "title": "Gallery",
+    "section": "",
+    "text": "Coming soon—visualizations from magnetotelluric surveys, gravity models, and 3D geophysical inversions."
+  },
+  {
+    "objectID": "gallery/index.html#featured-projects",
+    "href": "gallery/index.html#featured-projects",
+    "title": "Gallery",
+    "section": "",
+    "text": "Explore large-scale 3D models and survey results.\n\n\n\nExplore data interactively through Jupyter notebooks and web-based tools."
+  },
+  {
+    "objectID": "gallery/index.html#contributing",
+    "href": "gallery/index.html#contributing",
+    "title": "Gallery",
+    "section": "",
+    "text": "Have visualizations to share? Submit them to our gallery."
+  },
+  {
+    "objectID": "gravity/index.html",
+    "href": "gravity/index.html",
+    "title": "Gravity",
+    "section": "",
+    "text": "Gravity methods are essential for understanding subsurface density variations. Our Julia packages provide tools for gravity data processing, forward modeling, and inversion.\n\n\n\n\n\nJulia codes for gravity geophysics research and applications, including:\n\nGravity forward modeling\nInversion techniques\nData processing workflows\n\n\n\n\nNeural network approaches for gravity inversion.\n\n\n\n\n\nCrustal structure imaging\nResource exploration\nGeothermal prospecting\n3D model construction\n\n\n\n\nComing soon—publications and case studies in gravity geophysics."
+  },
+  {
+    "objectID": "gravity/index.html#overview",
+    "href": "gravity/index.html#overview",
+    "title": "Gravity",
+    "section": "",
+    "text": "Gravity methods are essential for understanding subsurface density variations. Our Julia packages provide tools for gravity data processing, forward modeling, and inversion."
+  },
+  {
+    "objectID": "gravity/index.html#key-packages",
+    "href": "gravity/index.html#key-packages",
+    "title": "Gravity",
+    "section": "",
+    "text": "Julia codes for gravity geophysics research and applications, including:\n\nGravity forward modeling\nInversion techniques\nData processing workflows\n\n\n\n\nNeural network approaches for gravity inversion."
+  },
+  {
+    "objectID": "gravity/index.html#applications",
+    "href": "gravity/index.html#applications",
+    "title": "Gravity",
+    "section": "",
+    "text": "Crustal structure imaging\nResource exploration\nGeothermal prospecting\n3D model construction"
+  },
+  {
+    "objectID": "gravity/index.html#latest-work",
+    "href": "gravity/index.html#latest-work",
+    "title": "Gravity",
+    "section": "",
+    "text": "Coming soon—publications and case studies in gravity geophysics."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "JuliaGeophysics",
+    "section": "",
+    "text": "JuliaGeophysics\nA collection of Julia packages for geophysical research, modeling, and applications.\n\n\nExplore our packages for magnetotellurics, gravity, and more.\nJuliaGeophysics is an organization dedicated to developing high-performance, open-source Julia packages for geophysical applications. Our packages span electromagnetic methods (magnetotellurics, controlled-source EM), gravity, seismology, and more.\nWe aim to provide:\n\nEfficient algorithms for geophysical forward modeling and inversion\nReproducible research through open-source, well-documented code\nModern Julia for numerical computing and scientific computing\nCommunity-driven development and contributions\n\nBrowse our packages and research on this site, or visit our GitHub organization.\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "magnetotellurics/index.html",
+    "href": "magnetotellurics/index.html",
+    "title": "Magnetotellurics",
+    "section": "",
+    "text": "Magnetotelluric (MT) methods are a powerful tool for imaging the electrical conductivity of the Earth’s subsurface. Our Julia packages provide efficient implementations of MT forward modeling and inversion.\n\n\n\n\n\nA comprehensive Julia package for magnetotelluric research and applications, including:\n\n1D and 2D forward modeling\n2D VFSA inversion\n3D visualization\nAPI reference and examples\n\nVisit MTGeophysics.jl documentation →\n\n\n\n\nComing soon—publications and case studies in magnetotellurics."
+  },
+  {
+    "objectID": "magnetotellurics/index.html#overview",
+    "href": "magnetotellurics/index.html#overview",
+    "title": "Magnetotellurics",
+    "section": "",
+    "text": "Magnetotelluric (MT) methods are a powerful tool for imaging the electrical conductivity of the Earth’s subsurface. Our Julia packages provide efficient implementations of MT forward modeling and inversion."
+  },
+  {
+    "objectID": "magnetotellurics/index.html#key-packages",
+    "href": "magnetotellurics/index.html#key-packages",
+    "title": "Magnetotellurics",
+    "section": "",
+    "text": "A comprehensive Julia package for magnetotelluric research and applications, including:\n\n1D and 2D forward modeling\n2D VFSA inversion\n3D visualization\nAPI reference and examples\n\nVisit MTGeophysics.jl documentation →"
+  },
+  {
+    "objectID": "magnetotellurics/index.html#research",
+    "href": "magnetotellurics/index.html#research",
+    "title": "Magnetotellurics",
+    "section": "",
+    "text": "Coming soon—publications and case studies in magnetotellurics."
+  },
+  {
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Coming soon—links to papers and reproducible research code from JuliaGeophysics team members.\n\n\n\nSee Publications repository for codes and data associated with our research.\n\n\n\nIf you have publications using JuliaGeophysics packages, we’d love to feature them here. Please open an issue or submit a pull request."
+  },
+  {
+    "objectID": "publications/index.html#peer-reviewed-research",
+    "href": "publications/index.html#peer-reviewed-research",
+    "title": "Publications",
+    "section": "",
+    "text": "Coming soon—links to papers and reproducible research code from JuliaGeophysics team members."
+  },
+  {
+    "objectID": "publications/index.html#repository",
+    "href": "publications/index.html#repository",
+    "title": "Publications",
+    "section": "",
+    "text": "See Publications repository for codes and data associated with our research."
+  },
+  {
+    "objectID": "publications/index.html#contributing",
+    "href": "publications/index.html#contributing",
+    "title": "Publications",
+    "section": "",
+    "text": "If you have publications using JuliaGeophysics packages, we’d love to feature them here. Please open an issue or submit a pull request."
+  }
+]

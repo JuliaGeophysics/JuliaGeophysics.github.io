@@ -1,0 +1,27 @@
+---
+pagetitle: "Magnetotellurics"
+toc: true
+---
+
+# Magnetotellurics
+
+## Overview
+
+Magnetotelluric (MT) methods are a powerful tool for imaging the electrical conductivity of the Earth's subsurface. Our Julia packages provide efficient implementations of MT forward modeling and inversion.
+
+## Key Packages
+
+### MTGeophysics.jl
+
+A comprehensive Julia package for magnetotelluric research and applications, including:
+
+- 1D and 2D forward modeling
+- 2D VFSA inversion
+- 3D visualization
+- API reference and examples
+
+[Visit MTGeophysics.jl documentation →](https://juliageophysics.github.io/MTGeophysics.jl/)
+
+## Research
+
+Coming soon—publications and case studies in magnetotellurics.

@@ -1,0 +1,18 @@
+---
+pagetitle: "Publications"
+toc: true
+---
+
+# Publications
+
+## Peer-Reviewed Research
+
+Coming soon—links to papers and reproducible research code from JuliaGeophysics team members.
+
+## Repository
+
+See [Publications repository](https://github.com/JuliaGeophysics/Publications) for codes and data associated with our research.
+
+## Contributing
+
+If you have publications using JuliaGeophysics packages, we'd love to feature them here. Please [open an issue](https://github.com/JuliaGeophysics/Publications/issues) or submit a pull request.
